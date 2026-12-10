@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Glaze Automotive Detailing | Mobile Detailing, Paint Correction and Ceramic Coating in Tampa Bay</title>
+<meta name="description" content="Mobile auto detailing, paint correction and Gyeon ceramic coatings across Tampa Bay, based in New Tampa. Rated 5.0 on Google. Unofficial demo preview.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/studio-dirty.webp">
+<style>
+:root{--bg:#0A0A0B;--bg2:#121214;--card:#17171A;--white:#F4F2EE;--soft:#CFCAC2;--mute:#A8A39B;--line:rgba(244,242,238,.14);
+--acc:#C9B38A;--acc2:#D8C6A1;--acct:#D8C6A1;--serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--white);font:400 1rem/1.6 var(--sans);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acct);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--white);color:var(--bg);padding:10px 16px;z-index:200}.skip:focus{left:12px;top:12px}
+.demo-banner{position:fixed;left:0;right:0;bottom:0;z-index:120;text-align:center;font-size:.68rem;letter-spacing:.06em;padding:4px 10px;background:rgba(10,10,11,.88);color:var(--soft);border-top:1px solid var(--line)}
+header{position:fixed;left:0;right:0;top:0;z-index:100;transition:background .4s}
+header.solid{background:rgba(10,10,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding:14px clamp(16px,3.5vw,44px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 .95rem/1 var(--sans);letter-spacing:.32em}
+.logo i{width:14px;height:16px;background:var(--acc);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.links{display:flex;gap:4px;margin:0 auto;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(10,10,11,.45)}
+.links a{position:relative;padding:8px 14px;border-radius:999px;font-size:.8rem;font-weight:500;text-decoration:none;color:var(--soft);transition:color .25s,background .25s}
+.links a:hover{color:var(--white);background:rgba(244,242,238,.08)}
+.links a.on{background:var(--white);color:#0A0A0B}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid transparent;font:600 .86rem/1 var(--sans);letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,box-shadow .25s;will-change:transform}
+.btn .ar{transition:transform .3s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+.btn.acc{background:var(--acc);color:#0B0B0C}.btn.acc:hover{background:var(--acc2);box-shadow:0 10px 30px -12px rgba(201,179,138,.55)}
+.btn.ghost{background:rgba(244,242,238,.06);border-color:rgba(244,242,238,.28);color:var(--white)}.btn.ghost:hover{background:var(--white);color:#0A0A0B}
+.nav .btn{min-height:40px;padding:0 18px;font-size:.8rem}
+.eyebrow{display:block;margin:0 0 18px;font:600 .7rem/1.3 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+.disp{margin:0;font:400 clamp(2.6rem,1.4rem + 4.6vw,5.6rem)/1 var(--serif);letter-spacing:-.015em}
+.disp em{display:block;font-style:italic;color:var(--soft)}
+.lede{margin:20px 0 0;max-width:40ch;color:var(--soft);font-size:clamp(.98rem,.94rem + .2vw,1.1rem)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* hero */
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#050506}
+.hstage{position:absolute;inset:0;perspective:1400px}
+.hmedia{position:absolute;inset:-3%;transform-style:preserve-3d;touch-action:pan-y;cursor:grab}
+.hmedia.dragging{cursor:grabbing}
+.hmedia img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.hmedia .foam{-webkit-mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 300' preserveAspectRatio='none'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='3'/></filter><path filter='url(%23b)' fill='white' d='M-10 -20 H110 V150 C95 162 85 138 70 150 S45 164 30 149 S8 140 -10 152 Z'/></svg>");mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 300' preserveAspectRatio='none'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='3'/></filter><path filter='url(%23b)' fill='white' d='M-10 -20 H110 V150 C95 162 85 138 70 150 S45 164 30 149 S8 140 -10 152 Z'/></svg>");-webkit-mask-size:100% 300%;mask-size:100% 300%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:0% 100%;mask-position:0% 100%}
+.hmedia .clean{-webkit-mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='3.5'/></filter><path filter='url(%23b)' fill='white' d='M-20 -10 H150 C162 8 138 22 151 40 S164 64 148 80 S140 98 153 110 H-20 Z'/></svg>");mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='3.5'/></filter><path filter='url(%23b)' fill='white' d='M-20 -10 H150 C162 8 138 22 151 40 S164 64 148 80 S140 98 153 110 H-20 Z'/></svg>");-webkit-mask-size:300% 100%;mask-size:300% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:100% 0%;mask-position:100% 0%}
+.hshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,5,6,.9) 0,rgba(5,5,6,.62) 30%,rgba(5,5,6,0) 58%),linear-gradient(0deg,rgba(5,5,6,.85) 0,rgba(5,5,6,0) 26%),linear-gradient(180deg,rgba(5,5,6,.6) 0,rgba(5,5,6,0) 18%)}
+.htext{position:absolute;left:clamp(18px,4.5vw,64px);top:50%;transform:translateY(-54%);max-width:560px;z-index:3}
+.process{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;padding:0;list-style:none}
+.process li{font:600 .66rem/1 var(--sans);letter-spacing:.24em;padding:9px 12px;border:1px solid var(--line);border-radius:999px;color:var(--white);background:#0A0A0B;transition:color .35s,border-color .35s,background .35s}
+.process li.on{color:var(--white);border-color:var(--acc);background:#0A0A0B}
+.hbar{position:absolute;left:clamp(18px,4.5vw,64px);right:clamp(18px,4.5vw,64px);bottom:46px;z-index:3;display:flex;align-items:center;gap:16px}
+.hbar .lab{font:600 .66rem/1 var(--sans);letter-spacing:.28em;color:var(--soft)}
+.hbar .track{flex:1;height:2px;background:rgba(244,242,238,.16);border-radius:2px;overflow:hidden}
+.hbar .fill{height:100%;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.hbar .pct{min-width:4.2ch;text-align:right;font:400 2rem/1 var(--serif);font-variant-numeric:tabular-nums}
+.hint{position:absolute;z-index:3;right:clamp(18px,4.5vw,64px);bottom:96px;display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(10,10,11,.6);border:1px solid rgba(244,242,238,.3);font:600 .72rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;backdrop-filter:blur(6px);transition:opacity .5s,transform .5s;pointer-events:none}
+.hint svg{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(-4px)}50%{transform:translateX(4px)}}
+.hint.gone{opacity:0;transform:translateY(6px)}
+/* carousel */
+#hs{position:relative;background:var(--bg)}
+.hs-track{display:flex;flex-direction:column}
+.panel{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:center;isolation:isolate}
+.panel .bg{position:absolute;inset:0;z-index:-1}.panel .bg img{width:100%;height:100%;object-fit:cover}
+.pin{position:relative;z-index:2;padding:110px clamp(18px,4.5vw,64px) 80px;width:100%}
+.p-coat .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,11,.94) 0,rgba(10,10,11,.72) 36%,rgba(10,10,11,.15) 70%),linear-gradient(0deg,rgba(10,10,11,.9) 0,rgba(10,10,11,0) 40%)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:44px;max-width:760px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stats div{background:rgba(10,10,11,.78);padding:18px 20px;transition:background .3s}
+.stats div:hover{background:rgba(23,23,26,.95)}
+.stats b{display:block;font:400 clamp(1.5rem,1.1rem + 1vw,2.1rem)/1.1 var(--serif)}
+.stats span{display:block;margin-top:6px;font-size:.78rem;color:var(--soft)}
+.textlink{display:inline-flex;gap:8px;margin-top:26px;color:var(--white);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
+.textlink:hover{color:var(--acct)}
+/* slider */
+.p-corr{align-items:stretch}
+.ba{position:absolute;inset:0;z-index:0;touch-action:pan-y;cursor:ew-resize;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.ba .before{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 18px rgba(255,255,255,.5)}
+.ba .handle{position:absolute;top:30%;left:var(--pos,50%);width:58px;height:64px;transform:translate(-50%,-50%);border:0;padding:0;background:#fff;color:#0A0A0B;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);cursor:ew-resize;display:grid;place-items:center;transition:transform .25s var(--ease)}
+.ba .handle:hover,.ba.dragging .handle{transform:translate(-50%,-50%) scale(1.12)}
+.ba .handle:focus-visible{outline:none;box-shadow:none;filter:drop-shadow(0 0 0 #fff) drop-shadow(0 0 6px var(--acct))}
+.ba .tag{position:absolute;top:96px;padding:7px 12px;border-radius:6px;background:rgba(10,10,11,.72);border:1px solid var(--line);font:600 .66rem/1 var(--sans);letter-spacing:.24em}
+.ba .tag.a{left:clamp(18px,4.5vw,64px)}.ba .tag.b{right:clamp(18px,4.5vw,64px)}
+.corr-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(10,10,11,.92) 0,rgba(10,10,11,.55) 32%,rgba(10,10,11,0) 60%)}
+.p-corr .pin{align-self:flex-end;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;pointer-events:none}
+.p-corr .pin a,.p-corr .pin button{pointer-events:auto}
+.swirls{text-align:right}
+.swirls b{display:block;font:400 clamp(3rem,2rem + 4vw,6rem)/1 var(--serif);font-variant-numeric:tabular-nums}
+.swirls span{font:600 .66rem/1 var(--sans);letter-spacing:.26em;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(10,10,11,.6);font-size:.8rem;color:var(--soft)}
+/* switcher */
+.p-svc{background:radial-gradient(80% 70% at 75% 50%,#1a1a1e,#0A0A0B)}
+.svc-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.opts{display:grid;gap:10px;margin-top:30px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(244,242,238,.03);cursor:pointer;transition:border-color .25s,background .25s,transform .25s var(--ease)}
+.opt:hover{border-color:rgba(244,242,238,.4);transform:translateX(4px)}
+.opt .dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--mute);flex:none;transition:all .25s}
+.opt b{display:block;font-weight:600}.opt small{display:block;color:var(--mute);font-size:.8rem}
+.opt .pr{margin-left:auto;font:400 1.05rem/1 var(--serif);color:var(--soft)}
+.opt[aria-pressed="true"]{border-color:var(--acc);background:rgba(201,179,138,.06)}
+.opt[aria-pressed="true"] .dot{border-color:var(--acct);background:var(--acct);box-shadow:0 0 0 4px rgba(201,179,138,.2)}
+.swview{position:relative;aspect-ratio:16/10;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#111}
+.swview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s var(--ease),transform 1.2s var(--ease)}
+.swview img.on{opacity:1;transform:none}
+.swview::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,11,.85),rgba(10,10,11,0) 45%)}
+.swinfo{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.swinfo p{margin:0;max-width:44ch;font-size:.9rem;color:var(--soft)}
+.big{font:400 clamp(2.4rem,1.6rem + 2.6vw,4rem)/1 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font:600 .66rem/1 var(--sans);letter-spacing:.24em;color:var(--soft);display:block;margin-bottom:6px;text-transform:uppercase}
+.cap{margin-top:12px;font-size:.78rem;color:var(--mute)}
+/* pricing */
+.p-price .bg img{object-position:70% 50%}
+.p-price .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,11,.97) 0,rgba(10,10,11,.9) 44%,rgba(10,10,11,.25) 75%)}
+.quote{max-width:620px;padding:26px;border-radius:20px;background:rgba(18,18,20,.88);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.qlab{margin:20px 0 10px;font:600 .64rem/1 var(--sans);letter-spacing:.26em;color:var(--soft)}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:4px;border-radius:999px;border:1px solid var(--line)}
+.seg button{min-height:40px;border:0;border-radius:999px;background:transparent;color:var(--soft);font-weight:600;font-size:.85rem;cursor:pointer;transition:background .25s,color .25s}
+.seg button:hover{color:var(--white);background:rgba(244,242,238,.08)}
+.seg button[aria-pressed="true"]{background:var(--white);color:#0A0A0B}
+.pkgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pkg{text-align:left;padding:14px 14px 12px;border-radius:14px;border:1px solid var(--line);background:transparent;cursor:pointer;transition:border-color .25s,background .25s,transform .25s var(--ease)}
+.pkg:hover{border-color:rgba(244,242,238,.45);transform:translateY(-2px)}
+.pkg b{display:block;font-weight:600;font-size:.92rem}.pkg small{display:block;color:var(--mute);font-size:.76rem}
+.pkg .pp{display:block;margin-top:8px;font:400 1.45rem/1 var(--serif);font-variant-numeric:tabular-nums}
+.pkg[aria-pressed="true"]{border-color:var(--acc);background:rgba(201,179,138,.06)}
+.qfoot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:22px}
+.qtotal small{display:block;font:600 .64rem/1 var(--sans);letter-spacing:.26em;color:var(--soft);margin-bottom:8px}
+.qtotal b{font:400 clamp(2.2rem,1.6rem + 2vw,3.4rem)/1 var(--serif);font-variant-numeric:tabular-nums}
+.qnote{margin:14px 0 0;font-size:.82rem;color:var(--mute)}.qnote a{color:var(--white)}
+.qbtn{width:100%;margin-top:18px;min-height:52px}
+/* sections */
+.wrap{width:min(1200px,100% - clamp(32px,8vw,96px));margin:0 auto}
+section.blk{padding:clamp(72px,10vw,120px) 0;border-top:1px solid var(--line)}
+h2.sec{margin:0 0 16px;font:400 clamp(2rem,1.4rem + 2.4vw,3.2rem)/1.05 var(--serif)}
+.intro{max-width:60ch;color:var(--soft);margin:0 0 36px}
+.grid{display:grid;gap:16px}
+.work figure{margin:0;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .3s}
+.work figure:hover{transform:translateY(-6px);border-color:rgba(244,242,238,.35)}
+.work img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s var(--ease)}
+.work figure:hover img{transform:scale(1.05)}
+.work figcaption{padding:12px 14px;font-size:.86rem;color:var(--soft)}
+.rating{display:flex;align-items:center;gap:16px;margin:0 0 30px}
+.rating b{font:400 3.6rem/1 var(--serif)}
+.stars{display:flex;gap:3px;color:var(--acct)}
+.rating small{display:block;margin-top:6px;font:600 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:border-color .3s,transform .4s var(--ease)}
+blockquote:hover{border-color:rgba(244,242,238,.35);transform:translateY(-4px)}
+blockquote p{margin:0 0 14px;font:400 1.08rem/1.55 var(--serif)}
+blockquote cite{font-style:normal;font-weight:600;font-size:.86rem;color:var(--soft)}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none;color:var(--soft)}.facts b{color:var(--white)}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:11px 0;border-bottom:1px solid var(--line);color:var(--soft)}.hours td:last-child{text-align:right;color:var(--white)}
+.contact a{color:var(--white);text-underline-offset:3px}.contact a:hover{color:var(--acct)}
+footer{border-top:1px solid var(--line);padding:40px 0 70px;color:var(--mute);font-size:.86rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer b{color:var(--white);font:700 .95rem/1 var(--sans);letter-spacing:.3em}
+@media(min-width:768px){.grid.g3{grid-template-columns:repeat(3,1fr)}.grid.g2{grid-template-columns:repeat(2,1fr)}.grid.g4{grid-template-columns:repeat(4,1fr)}}
+/* panel */
+.scrim{position:fixed;inset:0;z-index:140;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .35s}
+.bpanel{position:fixed;top:0;right:0;bottom:0;z-index:150;width:min(460px,100%);background:#0F0F11;border-left:1px solid var(--line);transform:translateX(100%);transition:transform .55s var(--ease);display:flex;flex-direction:column;visibility:hidden}
+.bpanel.open{transform:none;visibility:visible}.scrim.open{opacity:1;pointer-events:auto}
+.bpanel .ph{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.bpanel .ph h2{margin:0;font:400 1.7rem/1 var(--serif)}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--white);font-size:1.3rem;cursor:pointer;transition:background .25s}.x:hover{background:rgba(244,242,238,.1)}
+.bpanel form,.bpanel .thanks{padding:22px 24px;overflow:auto;display:grid;gap:14px}
+.sum{margin:0;padding:12px 14px;border-radius:12px;border:1px solid var(--acc);background:rgba(201,179,138,.06);font-size:.9rem}
+label{display:grid;gap:6px;font-size:.84rem;font-weight:600;color:var(--soft)}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--white);background:#18181B;border:1px solid rgba(244,242,238,.28);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.small{font-size:.82rem;color:var(--mute);margin:0}
+.bpanel .thanks{display:none}.bpanel.done form{display:none}.bpanel.done .thanks{display:grid}
+.thanks h3{margin:0;font:400 1.8rem/1.1 var(--serif)}.thanks p{margin:0;color:var(--soft)}
+.cursor{position:fixed;left:0;top:0;z-index:300;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--acc);pointer-events:none;box-shadow:0 0 0 1px rgba(10,10,11,.35),0 0 14px rgba(201,179,138,.45);transition:width .25s var(--ease),height .25s var(--ease),margin .25s var(--ease),opacity .3s;opacity:0}
+.cursor.big{width:42px;height:42px;margin:-21px 0 0 -21px}
+.cursor.on{opacity:1}
+@media(pointer:fine){.has-cursor,.has-cursor a,.has-cursor button{cursor:none}.has-cursor .hmedia,.has-cursor .ba{cursor:none}}
+/* desktop horizontal mode */
+.hmode #hs{height:100svh;overflow:hidden}
+.hmode .hs-track{flex-direction:row;height:100svh;width:max-content;will-change:transform}
+.hmode .panel{width:100vw;height:100svh;min-height:0;flex:none}
+@media(min-width:768px){
+ .hmedia{inset:-3% -4% -3% 12%}
+ .quote{max-width:760px;padding:22px 26px}
+ .pkgs{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .p-price .pin{padding-top:84px;padding-bottom:44px}
+ .p-price .qlab{margin:14px 0 8px}
+}
+@media(min-width:768px) and (max-height:760px){.p-price .disp{font-size:2.4rem!important}.p-price .qbtn{margin-top:12px}}
+/* mobile */
+@media(max-width:767px){
+ .links{display:none}.nav{justify-content:space-between}
+ #hero{height:auto;min-height:0;padding-top:64px}
+ .hstage{position:relative;height:auto;aspect-ratio:16/10}
+ .hmedia{inset:0}
+ .hmedia img{object-position:58% 50%}
+ .hshade{background:linear-gradient(0deg,#050506 0,rgba(5,5,6,0) 30%),linear-gradient(180deg,rgba(5,5,6,.5),rgba(5,5,6,0) 25%)}
+ .htext{position:relative;left:auto;top:auto;transform:none;padding:22px 18px 0;max-width:none}
+ .hbar{position:relative;left:auto;right:auto;bottom:auto;padding:26px 18px 34px}
+ .hint{top:calc(64px + 62.5vw - 54px);bottom:auto;right:12px;font-size:.62rem;padding:8px 12px}
+ .panel{min-height:0}
+ .pin{padding:72px 18px 56px}
+ .p-coat{min-height:auto}.p-coat .bg::after{background:linear-gradient(0deg,rgba(10,10,11,.96) 0,rgba(10,10,11,.82) 55%,rgba(10,10,11,.5) 100%)}
+ .stats{grid-template-columns:1fr}
+ .p-corr{flex-direction:column}
+ .ba{position:relative;inset:auto;width:100%;aspect-ratio:4/3;order:-1}
+ .ba .tag{top:14px}.ba .handle{top:50%}
+ .corr-shade{display:none}
+ .p-corr .pin{flex-direction:column;align-items:flex-start;padding-top:28px;pointer-events:auto}
+ .swirls{text-align:left}
+ .svc-grid{grid-template-columns:1fr}
+ .swinfo{flex-direction:column;align-items:flex-start}
+ .p-price .bg::after{background:rgba(10,10,11,.9)}
+ .quote{padding:18px}
+ .seg button{font-size:.78rem}
+ footer{padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="nav">
+<a class="logo" href="#hero" data-go="hero" aria-label="Glaze, back to top"><i aria-hidden="true"></i>GLAZE</a>
+<nav class="links" aria-label="Sections">
+<a href="#hero" data-go="hero">Process</a><a href="#coat" data-go="coat">Coating</a><a href="#corr" data-go="corr">Correction</a><a href="#svc" data-go="svc">Services</a><a href="#price" data-go="price">Pricing</a><a href="#contact" data-go="contact">Contact</a>
+</nav>
+<button class="btn acc mag" type="button" data-open-panel>Book a detail <span class="ar" aria-hidden="true">&rarr;</span></button>
+</div></header>
+<main id="main">
+<section id="hero" aria-label="Dirty to flawless">
+ <div class="hstage">
+  <div class="hmedia" id="wash" role="img" aria-label="A black SUV in a dark studio going from dirty, to foamed, to clean. Drag or scroll to wash it.">
+   <img class="dirty" src="img/studio-dirty.webp" alt="" decoding="async">
+   <img class="foam" src="img/studio-foam.webp" alt="" decoding="async">
+   <img class="clean" src="img/studio-clean.webp" alt="" decoding="async">
+  </div>
+  <div class="hshade"></div>
+ </div>
+ <div class="htext">
+  <span class="eyebrow">Mobile Detailing &middot; New Tampa, FL</span>
+  <h1 class="disp">Dirty to<em>flawless.</em></h1>
+  <p class="lede">Hand wash, paint correction and Gyeon ceramic coatings, brought to your driveway across Tampa Bay.</p>
+  <div class="cta"><button class="btn acc mag" type="button" data-open-panel>Book a detail <span class="ar" aria-hidden="true">&rarr;</span></button><a class="btn ghost mag" href="#coat" data-go="coat">Our process</a></div>
+  <ol class="process" aria-label="Process"><li data-at="0">WASH</li><li data-at=".34">DECON</li><li data-at=".67">CORRECT</li><li data-at=".97">PROTECT</li></ol>
+ </div>
+ <div class="hint" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12"><path d="M1 6h20M5 2L1 6l4 4M17 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Drag to wash</div>
+ <div class="hbar" aria-hidden="true"><span class="lab">CLEAN</span><div class="track"><div class="fill"></div></div><span class="pct">0%</span></div>
+</section>
+
+<section id="hs" aria-label="Services tour">
+<div class="hs-track">
+ <article class="panel p-coat" id="coat" aria-labelledby="h-coat">
+  <div class="bg"><img src="img/water-beads.webp" alt="Water beading on glossy black paint (stylized render)" loading="lazy" decoding="async"></div>
+  <div class="pin">
+   <span class="eyebrow">Ceramic Coating &middot; Gyeon Q&sup2;</span>
+   <h2 class="disp" id="h-coat">Water rolls<em>right off.</em></h2>
+   <p class="lede">A hydrophobic layer bonded to the clear coat. It guards against UV rays, road grime, bird droppings and chemical etching, so water beads up and washes get easier.</p>
+   <div class="stats"><div><b>1, 3 or 5 yr</b><span>Coating options</span></div><div><b>From $600</b><span>One-year coating</span></div><div><b>Q&sup2; EVO</b><span>MOHS, SYNCRO, PURE, Matte</span></div></div>
+   <a class="textlink" href="#price" data-go="price">Price a coating <span class="ar" aria-hidden="true">&rarr;</span></a>
+  </div>
+ </article>
+ <article class="panel p-corr" id="corr" aria-labelledby="h-corr">
+  <div class="ba" id="ba" style="--pos:12%">
+   <img class="after" src="img/paint-corrected.webp" alt="Corrected black paint reflecting hexagon lights cleanly (stylized render)" loading="lazy" decoding="async">
+   <img class="before" src="img/paint-swirled.webp" alt="The same paint before correction, covered in swirl marks (stylized render)" loading="lazy" decoding="async">
+   <div class="line" aria-hidden="true"></div>
+   <button class="handle" type="button" role="slider" aria-label="Before and after paint correction" aria-valuemin="0" aria-valuemax="100" aria-valuenow="12" aria-valuetext="12% corrected"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M7 2L2 7l5 5M15 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+   <span class="tag a" aria-hidden="true">AFTER</span><span class="tag b" aria-hidden="true">BEFORE</span>
+  </div>
+  <div class="corr-shade"></div>
+  <div class="pin">
+   <div><span class="eyebrow">Paint Correction</span>
+   <h2 class="disp" id="h-corr">Erase every<em>swirl.</em></h2>
+   <p class="lede">Compounding and a refining polish level swirl marks, light scratches, oxidation and etching, checked under LED inspection lights.</p>
+   <div class="chips"><span>One step from $220</span><span>Two step from $350</span><span>Three step $500</span></div></div>
+   <div class="swirls" aria-hidden="true"><b id="swn">88%</b><span>SWIRLS IN VIEW</span></div>
+  </div>
+ </article>
+ <article class="panel p-svc" id="svc" aria-labelledby="h-svc">
+  <div class="pin"><div class="svc-grid">
+   <div><span class="eyebrow">Services</span><h2 class="disp" id="h-svc">Pick your<em>service.</em></h2>
+    <div class="opts" role="group" aria-label="Choose a service"><button class="opt" type="button" data-i="0" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span><b>Exterior Detail</b><small>From $80</small></span><span class="pr" aria-hidden="true">$80</span></button>
+<button class="opt" type="button" data-i="1" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span><b>Complete Detail</b><small>From $175</small></span><span class="pr" aria-hidden="true">$175</span></button>
+<button class="opt" type="button" data-i="2" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span><b>Paint Correction</b><small>From $220</small></span><span class="pr" aria-hidden="true">$220</span></button>
+<button class="opt" type="button" data-i="3" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span><b>Ceramic Coating</b><small>From $600</small></span><span class="pr" aria-hidden="true">$600</span></button></div></div>
+   <div><div class="swview"><img class="" src="img/chevy-wide.webp" alt="A classic blue Chevy after a Glaze detail" loading="lazy" decoding="async" data-i="0">
+<img class="on" src="img/black-wide.webp" alt="A black SUV with a deep gloss after a Glaze detail" loading="lazy" decoding="async" data-i="1">
+<img class="" src="img/grey-sedan.webp" alt="A grey sport sedan after a Glaze detail" loading="lazy" decoding="async" data-i="2">
+<img class="" src="img/grey-suv.webp" alt="A grey SUV after a Glaze detail" loading="lazy" decoding="async" data-i="3"><div class="swinfo"><p id="swdesc" aria-live="polite"></p><div class="big"><small>Starting at</small><span id="swprice">$175</span></div></div></div>
+    <p class="cap">Photos are real Glaze jobs from their website.</p></div>
+  </div></div>
+ </article>
+ <article class="panel p-price" id="price" aria-labelledby="h-price">
+  <div class="bg"><img src="img/studio-clean.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="pin"><div class="quote">
+   <span class="eyebrow">Instant Estimate</span>
+   <h2 class="disp" id="h-price" style="font-size:clamp(2.2rem,1.4rem + 3vw,3.8rem)">Price it.<em>Book it.</em></h2>
+   <p class="qlab" id="l-size">VEHICLE</p><div class="seg" role="group" aria-labelledby="l-size"><button type="button" data-size="0" aria-pressed="false">Coupe</button><button type="button" data-size="1" aria-pressed="false">Sedan</button><button type="button" data-size="2" aria-pressed="true">SUV</button><button type="button" data-size="3" aria-pressed="false">3-Row</button></div>
+   <p class="qlab" id="l-pkg">PACKAGE</p><div class="pkgs" role="group" aria-labelledby="l-pkg"><button class="pkg" type="button" data-pkg="0" aria-pressed="false"><b>Exterior Detail</b><small>Hand wash, decon, wheels, glass</small><span class="pp" data-pp="0">&nbsp;</span></button>
+<button class="pkg" type="button" data-pkg="1" aria-pressed="false"><b>Interior Detail</b><small>Vacuum, steam, seats, vents</small><span class="pp" data-pp="1">&nbsp;</span></button>
+<button class="pkg" type="button" data-pkg="2" aria-pressed="true"><b>Complete Detail</b><small>Interior and exterior together</small><span class="pp" data-pp="2">&nbsp;</span></button>
+<button class="pkg" type="button" data-pkg="3" aria-pressed="false"><b>Ceramic Coating</b><small>Gyeon, one year and up</small><span class="pp" data-pp="3">&nbsp;</span></button></div>
+   <div class="qfoot"><div class="qtotal"><small>STARTING PRICE</small><b id="qtotal" aria-live="polite">$199</b></div></div>
+   <button class="btn acc qbtn mag" type="button" id="qbtn" data-open-panel>Book selected for $199 <span class="ar" aria-hidden="true">&rarr;</span></button>
+   <p class="qnote">Call or text to pick a time: <a href="tel:+18138454569">(813) 845-4569</a>. Starting prices from Glaze&rsquo;s current pricing guide; final price after a free estimate.</p>
+  </div></div>
+ </article>
+</div>
+</section>
+
+<section class="blk" id="work" aria-labelledby="h-work"><div class="wrap">
+<span class="eyebrow">Real Glaze Jobs</span><h2 class="sec" id="h-work">Recent Work</h2>
+<p class="intro">Real photos of their own work, from the Glaze Automotive website.</p>
+<div class="grid g4 work">
+<figure><img src="img/black-card.webp" alt="A black SUV with a deep gloss after a full detail" loading="lazy"><figcaption>Black SUV, full detail</figcaption></figure>
+<figure><img src="img/chevy-card.webp" alt="A classic blue Chevy with polished chrome" loading="lazy"><figcaption>Classic Chevy, exterior detail</figcaption></figure>
+<figure><img src="img/grey-sedan.webp" alt="A grey sport sedan with black wheels after a detail" loading="lazy" style="object-position:40% 50%"><figcaption>Grey sport sedan</figcaption></figure>
+<figure><img src="img/grey-suv.webp" alt="A grey SUV after a detail, parked in a driveway" loading="lazy"><figcaption>Grey SUV</figcaption></figure>
+</div></div></section>
+
+<section class="blk" id="reviews" aria-labelledby="h-rev"><div class="wrap">
+<span class="eyebrow">Reviews</span><h2 class="sec" id="h-rev">What Clients Say</h2>
+<div class="rating"><b>5.0</b><div><span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg></span><small>124 Google Reviews</small></div></div>
+<p class="intro">A few words from clients, as published on the Glaze Automotive website.</p>
+<div class="grid g3">
+<blockquote><p>&ldquo;Frank from Glaze Automotive Detailing did an amazing job on my wife&rsquo;s Mazda CX-30. Scheduling was easy and he was very accommodating of our limited availability. He came out to our house and brought everything he needed with him; he didn&rsquo;t even need to connect to our hose or power.&rdquo;</p><cite>Robert D., Wesley Chapel</cite></blockquote>
+<blockquote><p>&ldquo;Frank came out to our house in New Port Richey, and did an awesome job on three of our cars. One is a lease return, the others are daily drivers. They look amazing, They look brand new. Very happy.&rdquo;</p><cite>Eric H., New Port Richey</cite></blockquote>
+<blockquote><p>&ldquo;Wow, my car looks beautiful. Just had it painted black. Got a ceramic coated wax put on. Great job!! Thank you.&rdquo;</p><cite>Robert R., New Port Richey</cite></blockquote>
+</div></div></section>
+
+<section class="blk" id="contact" aria-labelledby="h-area"><div class="wrap grid g2">
+<div><span class="eyebrow">Service Area</span><h2 class="sec" id="h-area">We Come To You</h2>
+<p class="intro">Based in New Tampa near Tampa Palms, serving all of Tampa Bay and the surrounding areas, with clients from Wesley Chapel to New Port Richey.</p>
+<ul class="facts"><li><b>Mobile:</b> Home, office or wherever the car is parked</li><li><b>Self-contained:</b> Their own water and electricity</li><li><b>Insured:</b> Fully insured, 110% satisfaction guarantee</li><li><b>Est. 2025:</b> About 10 years of detailing experience</li></ul></div>
+<div class="contact"><span class="eyebrow">Hours And Contact</span><h2 class="sec">Book A Free Estimate</h2>
+<table class="hours"><tbody><tr><td>Monday &ndash; Friday</td><td>6:00 AM &ndash; 8:00 PM</td></tr><tr><td>Saturday</td><td>6:00 AM &ndash; 2:00 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></tbody></table>
+<ul class="facts" style="margin-top:22px"><li><b>Call or text:</b> <a href="tel:+18138454569">(813) 845-4569</a></li><li><b>Email:</b> <a href="mailto:frankcorallo@glazeautomotivedetailing.com" style="word-break:break-all">frankcorallo@glazeautomotivedetailing.com</a></li><li><b>Social:</b> @GlazeAutomotiveDetailing</li></ul>
+<div class="cta"><button class="btn acc mag" type="button" data-open-panel>Book a detail <span class="ar" aria-hidden="true">&rarr;</span></button><a class="btn ghost mag" href="tel:+18138454569">Call now</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div><b>GLAZE</b><div style="margin-top:10px">Glaze Automotive Detailing &middot; Mobile detailing and ceramic coating &middot; Tampa Bay, FL</div></div>
+<div>Demo by Tampa Bay Web Studio<div style="margin-top:6px">Studio scenes are stylized renders for this demo; Recent Work shows real Glaze jobs.</div></div></div></footer>
+<div class="demo-banner" role="note">Unofficial demo &mdash; not affiliated until approved</div>
+
+<div class="scrim" data-close-panel></div>
+<aside class="bpanel" id="book" role="dialog" aria-modal="true" aria-labelledby="h-book" aria-hidden="true">
+<div class="ph"><h2 id="h-book">Book Your Detail</h2><button class="x" type="button" aria-label="Close booking panel" data-close-panel>&times;</button></div>
+<form novalidate>
+<p class="small">This is a preview form. It does not send anything.</p>
+<p class="sum" id="sum" hidden></p>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label>Vehicle<input name="vehicle" placeholder="Year, make and model"></label>
+<label>Service<select name="service" id="fsvc"><option>Complete Detail</option><option>Exterior Detail</option><option>Interior Detail</option><option>Paint Correction</option><option>Ceramic Coating</option><option>Monthly Maintenance</option><option>Motorcycle, RV Or Boat</option></select></label>
+<label>Anything We Should Know?<textarea name="notes"></textarea></label>
+<p class="small">Call or text to pick a time: <a href="tel:+18138454569">(813) 845-4569</a></p>
+<button class="btn acc" type="submit">Request my estimate <span class="ar" aria-hidden="true">&rarr;</span></button>
+</form>
+<div class="thanks" role="status"><h3>Thank you</h3><p>This is a demo, so nothing was sent. On the finished site this form would go straight to Glaze Automotive Detailing.</p><p>To book today, call or text <a href="tel:+18138454569">(813) 845-4569</a>.</p><button class="btn ghost" type="button" data-close-panel>Close</button></div>
+</aside>
+<div class="cursor" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+var DATA={"prices": {"sizes": ["Coupe", "Sedan", "SUV", "3-Row"], "packages": [{"id": "exterior", "name": "Exterior Detail", "sub": "Hand wash, decon, wheels, glass", "p": [80, 80, 100, null]}, {"id": "interior", "name": "Interior Detail", "sub": "Vacuum, steam, seats, vents", "p": [100, 120, 120, 140]}, {"id": "complete", "name": "Complete Detail", "sub": "Interior and exterior together", "p": [175, 199, 199, 220]}, {"id": "ceramic", "name": "Ceramic Coating", "sub": "Gyeon, one year and up", "p": [600, 600, 600, 600], "from": true}]}, "services": [{"name": "Exterior Detail", "price": 80, "desc": "Foam pre-soak, two-bucket hand wash, wheel and arch care, iron, bug and tar decon, tire dressing and streak-free glass."}, {"name": "Complete Detail", "price": 175, "desc": "The interior and exterior packages together, finished with a bumper-to-bumper quality check."}, {"name": "Paint Correction", "price": 220, "desc": "One-, two- or three-step machine correction, then sealed with an SiO2 sealant or a ceramic coating."}, {"name": "Ceramic Coating", "price": 600, "desc": "Decon and correction first, then a Gyeon coating bonded to the clear coat for multi-year protection."}]};
+var q=function(s,r){return (r||document).querySelector(s)},qa=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=matchMedia('(pointer: fine)').matches;
+var desk=matchMedia('(min-width: 768px)').matches;
+var G=window.gsap&&window.ScrollTrigger&&!reduce;
+var clamp=function(v){return Math.max(0,Math.min(1,v))};
+function fmt(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function roll(el,to,prefix){var from=parseFloat(el.dataset.v||to);el.dataset.v=to;if(reduce||from===to){el.textContent=(prefix||'')+fmt(to);return}
+ var t0=performance.now(),d=650;function f(t){var k=Math.min(1,(t-t0)/d);k=1-Math.pow(1-k,3);el.textContent=(prefix||'')+fmt(from+(to-from)*k);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+
+/* header */
+var hdr=q('header');addEventListener('scroll',function(){hdr.classList.toggle('solid',scrollY>40)},{passive:true});
+
+/* hero wash */
+var foam=q('#wash .foam'),clean=q('#wash .clean'),fill=q('.hbar .fill'),pct=q('.hbar .pct'),steps=qa('.process li'),hint=q('.hint');
+function setP(p){var f=clamp(p/.5),c=clamp((p-.45)/.55);
+ var fy=(100-f*100)+'%';foam.style.webkitMaskPosition='0% '+fy;foam.style.maskPosition='0% '+fy;
+ var cx=(100-c*100)+'%';clean.style.webkitMaskPosition=cx+' 0%';clean.style.maskPosition=cx+' 0%';
+ fill.style.transform='scaleX('+p+')';pct.textContent=Math.round(p*100)+'%';
+ steps.forEach(function(s){s.classList.toggle('on',p>=parseFloat(s.dataset.at)&&p>0.001)});}
+var heroST=null,proxy={p:0};
+if(G){
+ gsap.registerPlugin(ScrollTrigger);
+ var ht=gsap.to(proxy,{p:1,ease:'none',onUpdate:function(){setP(proxy.p)},scrollTrigger:{trigger:'#hero',start:'top top',end:'+=150%',pin:true,scrub:.6,anticipatePin:1}});
+ heroST=ht.scrollTrigger;
+}else{proxy.p=reduce?1:0;setP(proxy.p);if(reduce)q('.hint').lastChild.textContent='Drag to compare';}
+/* drag to wash */
+var wash=q('#wash'),dragging=false,sx=0,sp=0;
+wash.addEventListener('pointerdown',function(e){dragging=true;sx=e.clientX;sp=proxy.p;wash.classList.add('dragging');try{wash.setPointerCapture(e.pointerId)}catch(_){};hint.classList.add('gone')});
+wash.addEventListener('pointermove',function(e){if(!dragging)return;var w=wash.getBoundingClientRect().width;var p=clamp(sp+(e.clientX-sx)/(w*.7));
+ if(heroST){scrollTo(0,heroST.start+p*(heroST.end-heroST.start))}else{proxy.p=p;setP(p)}});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(t){wash.addEventListener(t,function(){dragging=false;wash.classList.remove('dragging')})});
+/* hero tilt */
+if(G&&fine){var hs=q('#hero');hs.addEventListener('pointermove',function(e){if(dragging)return;var r=hs.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+ gsap.to(wash,{rotationY:x*5,rotationX:-y*4,x:x*-22,y:y*-12,duration:.9,ease:'power2.out'})});
+ hs.addEventListener('pointerleave',function(){gsap.to(wash,{rotationY:0,rotationX:0,x:0,y:0,duration:1})});}
+
+/* before/after slider */
+var ba=q('#ba'),hd=q('#ba .handle'),swn=q('#swn'),touched=false,bad=false;
+function setPos(v){v=Math.max(0,Math.min(100,v));ba.style.setProperty('--pos',v+'%');hd.setAttribute('aria-valuenow',Math.round(v));hd.setAttribute('aria-valuetext',Math.round(v)+'% corrected');swn.textContent=Math.round(100-v)+'%'}
+function fromX(x){var r=ba.getBoundingClientRect();setPos((x-r.left)/r.width*100)}
+ba.addEventListener('pointerdown',function(e){touched=true;bad=true;ba.classList.add('dragging');try{ba.setPointerCapture(e.pointerId)}catch(_){};fromX(e.clientX)});
+ba.addEventListener('pointermove',function(e){if(bad)fromX(e.clientX)});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(t){ba.addEventListener(t,function(){bad=false;ba.classList.remove('dragging')})});
+hd.addEventListener('keydown',function(e){var v=parseFloat(hd.getAttribute('aria-valuenow'));var m={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5,PageDown:-20,PageUp:20};
+ if(e.key in m){v+=m[e.key]}else if(e.key==='Home'){v=0}else if(e.key==='End'){v=100}else return;e.preventDefault();touched=true;setPos(v)});
+setPos(reduce?50:12);
+
+/* service switcher */
+var opts=qa('.opt'),imgs=qa('.swview img'),swp=q('#swprice'),swd=q('#swdesc');
+function pick(i){opts.forEach(function(o){o.setAttribute('aria-pressed',o.dataset.i==i?'true':'false')});imgs.forEach(function(m){m.classList.toggle('on',m.dataset.i==i)});
+ roll(swp,DATA.services[i].price);swd.textContent=DATA.services[i].desc}
+opts.forEach(function(o){o.addEventListener('click',function(){pick(+o.dataset.i)})});
+swp.dataset.v=DATA.services[1].price;pick(1);
+
+/* pricing */
+var size=2,pkg=2,qt=q('#qtotal'),qb=q('#qbtn');
+function price(){var P=DATA.prices.packages[pkg],v=P.p[size];return {v:v,from:!!P.from,name:P.name}}
+function upd(){qa('.seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.size==size?'true':'false')});
+ qa('.pkg').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.pkg==pkg?'true':'false');var P=DATA.prices.packages[+b.dataset.pkg],v=P.p[size];q('[data-pp="'+b.dataset.pkg+'"]',b).textContent=v==null?'Quote':(P.from?'From ':'')+fmt(v)});
+ var r=price();if(r.v==null){qt.dataset.v='';qt.textContent='Quote';qb.innerHTML='Request a quote <span class="ar" aria-hidden="true">&rarr;</span>'}
+ else{if(!qt.dataset.v)qt.dataset.v=r.v;roll(qt,r.v,r.from?'From ':'');qb.innerHTML='Book selected '+(r.from?'from ':'for ')+fmt(r.v)+' <span class="ar" aria-hidden="true">&rarr;</span>'}}
+qa('.seg button').forEach(function(b){b.addEventListener('click',function(){size=+b.dataset.size;upd()})});
+qa('.pkg').forEach(function(b){b.addEventListener('click',function(){pkg=+b.dataset.pkg;upd()})});
+qt.dataset.v=199;upd();
+
+/* booking panel */
+var panel=q('#book'),scrim=q('.scrim'),last=null,sum=q('#sum'),fsvc=q('#fsvc');
+function openP(e){last=document.activeElement;panel.classList.remove('done');
+ if(e&&e.currentTarget&&e.currentTarget.id==='qbtn'){var r=price();sum.hidden=false;sum.textContent='Selected: '+r.name+' · '+DATA.prices.sizes[size]+' · '+(r.v==null?'quote on request':((r.from?'from ':'')+fmt(r.v)+' starting price'));fsvc.value=r.name}else{sum.hidden=true}
+ panel.classList.add('open');scrim.classList.add('open');panel.setAttribute('aria-hidden','false');setTimeout(function(){var f=q('input',panel);f&&f.focus()},80)}
+function closeP(){panel.classList.remove('open');scrim.classList.remove('open');panel.setAttribute('aria-hidden','true');last&&last.focus()}
+qa('[data-open-panel]').forEach(function(b){b.addEventListener('click',openP)});
+qa('[data-close-panel]').forEach(function(b){b.addEventListener('click',closeP)});
+document.addEventListener('keydown',function(e){if(!panel.classList.contains('open'))return;if(e.key==='Escape')closeP();
+ if(e.key==='Tab'){var f=qa('button,input,select,textarea,a[href]',panel).filter(function(x){return x.offsetParent!==null}),a=f[0],z=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+q('form',panel).addEventListener('submit',function(e){e.preventDefault();panel.classList.add('done');q('.thanks .btn',panel).focus()});
+
+/* horizontal carousel (desktop, motion) */
+var htl=null;
+if(G&&desk){
+ document.documentElement.classList.add('hmode');
+ var track=q('.hs-track'),W=function(){return innerWidth};
+ var sweep={v:12};
+ htl=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#hs',start:'top top',end:function(){return '+='+innerHeight*5.5},pin:true,scrub:.8,anticipatePin:1,invalidateOnRefresh:true}});
+ htl.addLabel('coat',0)
+  .fromTo('.p-coat .bg img',{scale:1.22},{scale:1.02,duration:2},0)
+  .fromTo('.p-coat .stats',{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.5},0.05)
+  .to(track,{x:function(){return -W()},duration:1},0.8).addLabel('corr',1.8)
+  .to(sweep,{v:100,duration:1.6,onUpdate:function(){if(!touched)setPos(sweep.v)}},1.6)
+  .to(track,{x:function(){return -W()*2},duration:1},3.4).addLabel('svc',4.4)
+  .to(track,{x:function(){return -W()*3},duration:1},5.2).addLabel('price',6.2)
+  .to({},{duration:.6},6.2);
+}else if(G){
+ gsap.fromTo('.p-coat .bg img',{scale:1.2},{scale:1,ease:'none',scrollTrigger:{trigger:'.p-coat',start:'top bottom',end:'bottom top',scrub:true}});
+ var sw2={v:12};gsap.to(sw2,{v:100,ease:'none',onUpdate:function(){if(!touched)setPos(sw2.v)},scrollTrigger:{trigger:'#ba',start:'top 75%',end:'bottom 25%',scrub:.5}});
+}
+
+/* nav: smooth scroll + active state */
+function targetY(id){if(id==='hero')return 0;
+ if(htl&&['coat','corr','svc','price'].indexOf(id)>-1)return Math.round(htl.scrollTrigger.labelToScroll(id))+2;
+ var el=document.getElementById(id);return el.getBoundingClientRect().top+scrollY-60}
+qa('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();scrollTo({top:targetY(a.dataset.go),behavior:reduce?'auto':'smooth'})})});
+var navs=qa('.links a');
+function active(){var y=scrollY+innerHeight*.4,ids=['hero','coat','corr','svc','price','contact'],cur='hero';
+ ids.forEach(function(id){if(y>=targetY(id)-innerHeight*.35)cur=id});
+ if(htl){var st=htl.scrollTrigger;if(scrollY>st.end+innerHeight*.3)cur=(scrollY+innerHeight*.5>=targetY('contact'))?'contact':'price'}
+ navs.forEach(function(n){n.classList.toggle('on',n.dataset.go===cur)})}
+addEventListener('scroll',active,{passive:true});active();
+
+/* cursor + magnetic */
+if(fine&&!reduce){
+ document.documentElement.classList.add('has-cursor');
+ var cur=q('.cursor'),mx=-50,my=-50,cx=-50,cy=-50;
+ addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;cur.classList.add('on');var t=e.target.closest&&e.target.closest('a,button,.ba,.hmedia,[role=slider]');cur.classList.toggle('big',!!t)},{passive:true});
+ document.addEventListener('pointerleave',function(){cur.classList.remove('on')});
+ (function loop(){cx+=(mx-cx)*.28;cy+=(my-cy)*.28;cur.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(loop)})();
+ qa('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transform='translate('+x*.22+'px,'+y*.32+'px)'});
+  b.addEventListener('pointerleave',function(){b.style.transition='transform .5s cubic-bezier(.2,.8,.2,1)';b.style.transform='';setTimeout(function(){b.style.transition=''},500)})});
+}
+window.__glaze={heroST:heroST,htl:htl,setP:setP,setPos:setPos};
+})();
+</script>
+</body>
+</html>
