@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Tinterz Tampa | Window Tint, Paint Protection Film, Ceramic Coating and Wraps</title>
-<meta name="description" content="Window tint, paint protection film, ceramic coating and vinyl wraps at Tinterz Tampa on Benjamin Rd. Rated 4.9 on Google. Unofficial demo preview.">
+<title>Tinterz | Window Tint, Paint Protection Film, Ceramic Coating and Wraps in Tampa, Orlando and Clearwater</title>
+<meta name="description" content="Window tint, paint protection film, ceramic coating and vinyl wraps at Tinterz shops in Tampa, Orlando and Clearwater. Unofficial demo preview.">
 <meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -309,6 +309,45 @@ textarea{min-height:90px;resize:vertical}
 @media(min-width:768px){.hshade{background:linear-gradient(90deg,rgba(5,5,6,.94) 0,rgba(5,5,6,.86) 30%,rgba(5,5,6,.6) 48%,rgba(5,5,6,0) 70%),linear-gradient(0deg,rgba(5,5,6,.85) 0,rgba(5,5,6,0) 26%),linear-gradient(180deg,rgba(5,5,6,.6) 0,rgba(5,5,6,0) 18%)}}
 @media(max-width:767px){.ba .tag{top:76px}}
 .demo-banner{pointer-events:none}
+/* ===== locations ===== */
+.locsw{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:rgba(10,10,11,.45);margin-left:8px}
+.locsw-l{position:absolute;left:-9999px}
+.locb{min-height:34px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--soft);font-weight:600;font-size:.76rem;cursor:pointer;transition:background .25s,color .25s}
+.locb:hover{color:var(--white);background:rgba(244,242,238,.08)}
+.locb[aria-pressed="true"]{background:var(--acc);color:#0B0B0C}
+.locpick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.locp{min-height:46px;padding:0 24px;border-radius:999px;border:1px solid var(--line);background:rgba(244,242,238,.03);color:var(--soft);font-weight:600;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.locp:hover{color:var(--white);border-color:rgba(244,242,238,.45)}
+.locp[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#0B0B0C}
+.locdetail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.locname{margin:0 0 16px;font:400 clamp(1.7rem,1.3rem + 1.2vw,2.3rem)/1.1 var(--serif)}
+.locinfo .facts a{color:var(--white);text-underline-offset:3px}
+.locmap{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:280px;background:#111}
+.locmap iframe{display:block;width:100%;height:100%;min-height:280px;border:0;filter:grayscale(.35) invert(.9) hue-rotate(180deg)}
+.sr-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cards-h{margin:40px 0 16px;font:400 1.5rem/1.1 var(--serif)}
+.loccards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.loccard{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card);transition:border-color .3s}
+.loccard.sel{border-color:var(--acc);background:linear-gradient(0deg,rgba(201,179,138,.06),rgba(201,179,138,.06)),var(--card)}
+.loccard h4{margin:0 0 10px;font:400 1.35rem/1.1 var(--serif)}
+.loccard p{margin:0 0 8px;color:var(--soft);font-size:.94rem}
+.loccard a{color:var(--white);text-underline-offset:3px}
+.loccard .hrs{font-size:.86rem;color:var(--mute)}
+.locacts{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px}
+.locacts .textlink{margin-top:0;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;font:600 .9rem/1.2 var(--sans);color:var(--white)}
+.loccontact{margin-top:28px}
+.loccontact .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1023px){.locsw{margin-left:0}}
+@media(max-width:767px){
+ .nav{flex-wrap:wrap;gap:10px}
+ .locsw{order:3;width:100%;justify-content:center}
+ .locb{flex:1;min-height:38px}
+ .locdetail{grid-template-columns:1fr;padding:18px}
+ .loccards{grid-template-columns:1fr}
+ .loccontact .facts{grid-template-columns:1fr}
+ #hero{padding-top:118px}
+ .hint{top:calc(118px + 62.5vw - 54px)}
+}
 </style>
 </head>
 <body>
@@ -319,6 +358,7 @@ textarea{min-height:90px;resize:vertical}
 <nav class="links" aria-label="Sections">
 <a href="#hero" data-go="hero">Work</a><a href="#tint" data-go="tint">Tint</a><a href="#wrap" data-go="wrap">Wraps</a><a href="#svc" data-go="svc">Services</a><a href="#price" data-go="price">Pricing</a><a href="#contact" data-go="contact">Contact</a>
 </nav>
+<div class="locsw" role="group" aria-label="Choose a Location"><span class="locsw-l" aria-hidden="true">Location</span><button type="button" class="locb" data-loc="tampa" aria-pressed="true">Tampa</button><button type="button" class="locb" data-loc="orlando" aria-pressed="false">Orlando</button><button type="button" class="locb" data-loc="clearwater" aria-pressed="false">Clearwater</button></div>
 <button class="btn acc mag" type="button" data-open-panel>Get a Quote <span class="ar" aria-hidden="true">&rarr;</span></button>
 </div></header>
 <main id="main">
@@ -335,7 +375,7 @@ textarea{min-height:90px;resize:vertical}
  <div class="htext">
   <span class="eyebrow">Window Tint &middot; PPF &middot; Ceramic Coating &middot; Wraps</span>
   <h1 class="disp">Tint. Protect.<em>Transform.</em></h1>
-  <p class="lede">LLumar window tint, paint protection film, ceramic coating and vinyl wraps, installed at the Tampa shop on Benjamin Rd.</p>
+  <p class="lede">LLumar window tint, paint protection film, ceramic coating and vinyl wraps, installed at Tinterz shops in Tampa, Orlando and Clearwater.</p>
   <div class="cta"><button class="btn acc mag" type="button" data-open-panel>Get a Quote <span class="ar" aria-hidden="true">&rarr;</span></button><a class="btn ghost mag" href="#tint" data-go="tint">Try the Shade Tool</a></div>
   <ol class="process" aria-label="Services"><li data-at=".02">TINT</li><li data-at=".36">PPF</li><li data-at=".69">COATING</li><li data-at=".97">WRAPS</li></ol>
  </div>
@@ -411,7 +451,7 @@ textarea{min-height:90px;resize:vertical}
    <div class="qfoot"><div class="qtotal"><small id="qlabel">STARTING PRICE</small><b id="qtotal" aria-live="polite">$440</b></div></div>
    <p class="qsel" id="qsel" aria-live="polite"></p>
    <button class="btn acc qbtn mag" type="button" id="qbtn" data-open-panel>Book Selected for $440 <span class="ar" aria-hidden="true">&rarr;</span></button>
-   <p class="qnote">Call or text to pick a time: <a href="tel:+18133335068">(813) 333-5068</a>. Tint prices are from the Tinterz Tampa price chart and exclude the windshield and sunroof. Other services are quoted after a look at the car.</p>
+   <p class="qnote">Call or text <span data-loc-name></span> to pick a time: <a data-loc-tel href="tel:+18133335068">(813) 333-5068</a>. <span id="qchart">Tint prices are from the Tinterz tint price chart, which is the same for Tampa and Orlando, and exclude the windshield and sunroof.</span> Other services are quoted after a look at the car. and exclude the windshield and sunroof. Other services are quoted after a look at the car.</p>
    </div>
   </div></div>
  </article>
@@ -432,25 +472,35 @@ textarea{min-height:90px;resize:vertical}
 
 <section class="blk" id="reviews" aria-labelledby="h-rev"><div class="wrap">
 <span class="eyebrow">Reviews</span><h2 class="sec" id="h-rev">What Clients Say</h2>
-<div class="rating"><b>4.9</b><div><span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg></span><small>900+ Google Reviews &middot; Tampa Shop</small></div></div>
-<p class="intro">Verified Google reviews, as published on the Tinterz website.</p>
+<div class="rating"><b>4.9</b><div><span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg></span><small>900+ Google Reviews</small></div></div>
+<p class="intro">Verified Google reviews of the Tampa shop, as published on the Tinterz website.</p>
 <div class="grid g3">
 <blockquote><p>&ldquo;I&rsquo;m very happy I chose Tinterz. It was a great experience with an excellent outcome. I had ceramic tinting, paint correction, and ceramic coating done on my GTI. I was impressed with the professionalism of the entire operation. It was a pleasure working with the front office staff (thank you Diana). They only use top-notch products. The craftsmanship of the installers is impressive. You won&rsquo;t be disappointed.&rdquo;</p><cite>Mark C.</cite></blockquote>
 <blockquote><p>&ldquo;This company is a LLumar authorized dealer. Very clean and professional environment. The staff is very knowledgeable and professional. I chose to put the full ceramic tints that block 90% of the heat. The car came out looking absolutely stunning. Thank you Tinterz and specifically Diana for being the best manager and coordinator for the job. I highly recommend anyone to go to Tinterz to get their vehicles worked on. I will be back for the wife&rsquo;s car.&rdquo;</p><cite>Brian Caroli</cite></blockquote>
 <blockquote><p>&ldquo;I am very happy that I chose Tinterz. They are professionals and their work is on another level and they are definitely the best. Diana treated me like I was part of her family. My Alfa Romeo Giulia was on display. Highly recommended. I have a different car after this product. Thanks Tinterz.&rdquo;</p><cite>G G</cite></blockquote>
 </div></div></section>
 
-<section class="blk" id="contact" aria-labelledby="h-area"><div class="wrap grid g2">
-<div><span class="eyebrow">Tampa Shop</span><h2 class="sec" id="h-area">Visit Tinterz Tampa</h2>
-<p class="intro">A full-service film shop on Benjamin Rd. Tinterz gives same-day quotes by phone or through the contact form, and visitors can enjoy complimentary valet services and lounges to relax in.</p>
-<ul class="facts"><li><b>Address:</b> 6818 Benjamin Rd, Tampa, FL 33634</li><li><b>Tint:</b> Manufacturer&rsquo;s limited lifetime warranty</li><li><b>Paint Protection Film:</b> LLumar 10-year manufacturer warranty</li><li><b>Also in Orlando:</b> Tinterz has a second shop on McCoy Rd</li></ul></div>
-<div class="contact"><span class="eyebrow">Hours and Contact</span><h2 class="sec">Get a Custom Quote</h2>
-<table class="hours"><tbody><tr><td>Monday &ndash; Saturday</td><td>9:00 AM &ndash; 6:00 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></tbody></table>
-<ul class="facts" style="margin-top:22px"><li><b>Call or text:</b> <a href="tel:+18133335068">(813) 333-5068</a></li><li><b>Email:</b> <a href="mailto:support@tinterz.net">support@tinterz.net</a></li><li><b>Social:</b> @tinterzofficial on Instagram, Tinterz Tampa on Facebook</li></ul>
-<div class="cta"><button class="btn acc mag" type="button" data-open-panel>Get a Quote <span class="ar" aria-hidden="true">&rarr;</span></button><a class="btn ghost mag" href="tel:+18133335068">Call Now</a></div>
-</div></div></section>
+<section class="blk" id="contact" aria-labelledby="h-area"><div class="wrap">
+<span class="eyebrow">Our Locations</span><h2 class="sec" id="h-area">Visit a Tinterz Shop</h2>
+<p class="intro">Tinterz gives same-day quotes by phone or through the contact form, and visitors can enjoy complimentary valet services and lounges to relax in. Choose a shop to see its details.</p>
+<div class="locpick" role="group" aria-label="Choose a Location"><button type="button" class="locp" data-loc="tampa" aria-pressed="true">Tampa</button><button type="button" class="locp" data-loc="orlando" aria-pressed="false">Orlando</button><button type="button" class="locp" data-loc="clearwater" aria-pressed="false">Clearwater</button></div>
+<div class="locdetail" id="locdetail">
+ <div class="locinfo">
+  <h3 class="locname" id="locname">Tinterz Tampa</h3>
+  <ul class="facts"><li><b>Address:</b> <span id="locaddr">6818 Benjamin Rd, Tampa, FL 33634</span></li><li><b>Phone:</b> <a data-loc-tel href="tel:+18133335068">(813) 333-5068</a></li><li><b>Hours:</b> Monday &ndash; Saturday, 9:00 AM &ndash; 6:00 PM. Sunday closed.</li></ul>
+  <div class="cta"><a class="btn acc mag" id="locdir" href="https://www.google.com/maps/dir/?api=1&amp;destination=6818+Benjamin+Rd%2C+Tampa%2C+FL+33634" target="_blank" rel="noopener">Get Directions <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn ghost mag" data-loc-tel href="tel:+18133335068">Call Now</a><button class="btn ghost mag" type="button" data-open-panel>Get a Quote</button></div>
+ </div>
+ <div class="locmap"><iframe id="locmap" title="Map of Tinterz Tampa" src="https://www.google.com/maps?q=6818+Benjamin+Rd%2C+Tampa%2C+FL+33634&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div>
+<p class="sr-live" id="loclive" aria-live="polite"></p>
+<h3 class="cards-h">All Locations</h3>
+<div class="loccards" id="loccards"><article class="loccard" data-card="tampa"><h4>Tinterz Tampa</h4><p>6818 Benjamin Rd, Tampa, FL 33634</p><p><a href="tel:+18133335068">(813) 333-5068</a></p><p class="hrs">Mon &ndash; Sat, 9:00 AM &ndash; 6:00 PM<br>Sunday closed</p><div class="locacts"><button type="button" class="textlink locsel" data-loc="tampa" aria-pressed="false">Select Tampa</button><a class="textlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=6818+Benjamin+Rd%2C+Tampa%2C+FL+33634" target="_blank" rel="noopener" aria-label="Directions to Tinterz Tampa">Directions</a></div></article>
+<article class="loccard" data-card="orlando"><h4>Tinterz Orlando</h4><p>6985 McCoy Rd, Suite 400, Orlando, FL 32822</p><p><a href="tel:+14075500072">(407) 550-0072</a></p><p class="hrs">Mon &ndash; Sat, 9:00 AM &ndash; 6:00 PM<br>Sunday closed</p><div class="locacts"><button type="button" class="textlink locsel" data-loc="orlando" aria-pressed="false">Select Orlando</button><a class="textlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=6985+McCoy+Rd%2C+Suite+400%2C+Orlando%2C+FL+32822" target="_blank" rel="noopener" aria-label="Directions to Tinterz Orlando">Directions</a></div></article>
+<article class="loccard" data-card="clearwater"><h4>Tinterz Clearwater</h4><p>4499 126th Ave N, Clearwater, FL 33762</p><p><a href="tel:+17274767744">(727) 476-7744</a></p><p class="hrs">Mon &ndash; Sat, 9:00 AM &ndash; 6:00 PM<br>Sunday closed</p><div class="locacts"><button type="button" class="textlink locsel" data-loc="clearwater" aria-pressed="false">Select Clearwater</button><a class="textlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=4499+126th+Ave+N%2C+Clearwater%2C+FL+33762" target="_blank" rel="noopener" aria-label="Directions to Tinterz Clearwater">Directions</a></div></article></div>
+<div class="contact loccontact"><ul class="facts"><li><b>Tint:</b> Manufacturer&rsquo;s limited lifetime warranty</li><li><b>Paint Protection Film:</b> LLumar 10-year manufacturer warranty</li><li><b>Email:</b> <a href="mailto:support@tinterz.net">support@tinterz.net</a></li><li><b>Social:</b> @tinterzofficial on Instagram, Tinterz Tampa on Facebook</li></ul></div>
+</div></section>
 </main>
-<footer><div class="wrap"><div><b>TINTERZ</b><div style="margin-top:10px">Tinterz Tampa &middot; Window tint, PPF, ceramic coating and wraps &middot; Tampa, FL</div></div>
+<footer><div class="wrap"><div><b>TINTERZ</b><div style="margin-top:10px">Tinterz &middot; Window tint, PPF, ceramic coating and wraps &middot; Tampa, Orlando and Clearwater, FL</div></div>
 <div>Demo by Tampa Bay Web Studio<div style="margin-top:6px">All photos are real Tinterz work from their website. The shade preview is a simulation.</div></div></div></footer>
 <div class="demo-banner" role="region" aria-label="Demo notice">Unofficial demo &mdash; not affiliated until approved</div>
 
@@ -472,18 +522,19 @@ textarea{min-height:90px;resize:vertical}
 <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
 <label>Vehicle<input name="vehicle" placeholder="Year, make and model"></label>
 <label>Service<select name="service" id="fsvc"><option>Window Tint</option><option>Paint Protection Film</option><option>Ceramic Coating</option><option>Vinyl Wrap</option><option>Residential Tint</option><option>Commercial Tint</option></select></label>
+<label>Location<select name="location" id="floc"><option value="tampa">Tinterz Tampa</option><option value="orlando">Tinterz Orlando</option><option value="clearwater">Tinterz Clearwater</option></select></label>
 <label>Anything We Should Know?<textarea name="notes"></textarea></label>
-<p class="small">Call or text to pick a time: <a href="tel:+18133335068">(813) 333-5068</a></p>
+<p class="small">Call or text <span data-loc-name></span> to pick a time: <a data-loc-tel href="tel:+18133335068">(813) 333-5068</a></p>
 <button class="btn acc" type="submit">Request My Quote <span class="ar" aria-hidden="true">&rarr;</span></button>
 </form>
-<div class="thanks" role="status"><h3>Thank You</h3><p>This is a demo, so nothing was sent. On the finished site this form would go straight to the Tinterz Tampa team.</p><p>To book today, call or text <a href="tel:+18133335068">(813) 333-5068</a>.</p><button class="btn ghost" type="button" data-close-panel>Close</button></div>
+<div class="thanks" role="status"><h3>Thank You</h3><p>This is a demo, so nothing was sent. On the finished site this form would go straight to the Tinterz team.</p><p>To book today, call or text <span data-loc-name></span> at <a data-loc-tel href="tel:+18133335068">(813) 333-5068</a>.</p><button class="btn ghost" type="button" data-close-panel>Close</button></div>
 </div>
 <div class="cursor" aria-hidden="true"></div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script>
 (function(){
-var DATA={"shades": [[5, "Limo", "Limo dark. Darker than Florida allows on any passenger window, shown here for comparison only.", 0.2], [20, "Dark", "Legal behind the driver on cars (15% minimum). Too dark for front side windows, where Florida requires 28% or lighter.", 0.5], [35, "Medium", "Legal on every side window. Tinterz recommends 35% ceramic on the front sides of a Tesla for a clean look.", 0.85], [50, "Light", "A lighter, subtle tint that stays legal on every side window.", 1.3], [70, "Clear", "Nearly clear. Tinterz recommends 70% or lighter clear ceramic on a windshield.", 1.9]], "services": [{"name": "Window Tint", "img": "svc-tint", "alt": "A white Corvette inside the Tinterz shop", "pr": "From $200", "desc": "LLumar ceramic and carbon films in four lines (Classic, CTX, Pinnacle and Stratos), with a manufacturer’s limited lifetime warranty.", "big": {"label": "Starting At", "num": 200, "pre": "$", "suf": ""}}, {"name": "Paint Protection Film", "img": "svc-ppf", "alt": "A Tinterz installer applying paint protection film to a red car", "pr": "10-Yr Warranty", "desc": "Self-healing film for rock chips and scratches, from Partial Front to Full Body, with 0% APR for 12 months on approved credit.", "big": {"label": "LLumar Warranty", "num": 10, "pre": "", "suf": " Yr"}}, {"name": "Ceramic Coating", "img": "svc-coating", "alt": "A black Corvette with a deep gloss finish at Tinterz", "pr": "Request a Quote", "desc": "Ceramic Pro coatings in 1-, 3- and 5-year packages, applied after a wash and clay bar decon.", "big": {"label": "Pricing", "text": "Custom Quote"}}, {"name": "Vinyl Wraps", "img": "svc-wrap", "alt": "A purple wrapped Tesla inside the Tinterz shop", "pr": "$2,500–$5,000", "desc": "Gloss, satin, matte, metallic, carbon fiber and color-shift films that can be removed without harming the original paint.", "big": {"label": "Typical Range", "text": "$2,500–$5,000"}}], "vehicles": [["Two-Door Coupe", [200, 300, 350, 500]], ["Four-Door Sedan", [220, 330, 440, 640]], ["Small SUV", [280, 350, 400, 580]], ["Full-Size SUV", [300, 400, 450, 640]], ["Pickup Truck", [300, 400, 450, 640]], ["Cybertruck", [300, 400, 450, 640]], ["Tesla Model 3", [480, 580, 680, 880]], ["Tesla Model S", [380, 480, 580, 780]], ["Tesla Model X", [480, 580, 680, 880]], ["Tesla Model Y", [380, 480, 580, 780]]], "quote": {"tint": {"name": "Window Tint", "lab": "FILM", "vehicles": true, "def": 2, "opts": [{"n": "Classic", "s": "Dyed film"}, {"n": "CTX", "s": "Ceramic and dye hybrid"}, {"n": "Pinnacle", "s": "Premium nano-ceramic"}, {"n": "Stratos", "s": "Hybrid-matrix nano-ceramic"}]}, "ppf": {"name": "Paint Protection Film", "lab": "COVERAGE", "vehicles": false, "def": 1, "opts": [{"n": "Partial Front", "s": "Half hood, front bumper and partial fenders"}, {"n": "Full Front", "s": "Full hood, bumper, fenders and mirrors"}, {"n": "Track Pack", "s": "Full front plus rocker panels, A-pillars and roof edge"}, {"n": "Full Body", "s": "Doors, rear bumper and trunk included"}]}, "coating": {"name": "Ceramic Coating", "lab": "PACKAGE", "vehicles": false, "def": 1, "opts": [{"n": "1-Year Package", "s": "Wash, clay bar decon and a Ceramic Pro top coat"}, {"n": "3-Year Package", "s": "Ceramic Pro 9H plus a top coat"}, {"n": "5-Year Package", "s": "Four layers of Ceramic Pro 9H"}]}, "wrap": {"name": "Vinyl Wraps", "lab": "FINISH", "vehicles": false, "def": 0, "opts": [{"n": "Gloss", "s": "Vinyl finish"}, {"n": "Satin", "s": "Vinyl finish"}, {"n": "Matte", "s": "Vinyl finish"}, {"n": "Metallic", "s": "Vinyl finish"}, {"n": "Carbon Fiber", "s": "Vinyl finish"}, {"n": "Color-Shift", "s": "Vinyl finish"}]}}, "work": [["work-lambo-blue", "Blue Lamborghini inside the Tinterz shop"], ["work-countach", "Red Lamborghini, front"], ["work-urus-wrap", "Lamborghini with a printed PPF livery"], ["work-porsche-green", "Green Porsche"], ["work-countach-rear", "Red Lamborghini, rear"], ["work-shop", "Inside the Tinterz shop"]]};
+var DATA={"shades": [[5, "Limo", "Limo dark. Darker than Florida allows on any passenger window, shown here for comparison only.", 0.2], [20, "Dark", "Legal behind the driver on cars (15% minimum). Too dark for front side windows, where Florida requires 28% or lighter.", 0.5], [35, "Medium", "Legal on every side window. Tinterz recommends 35% ceramic on the front sides of a Tesla for a clean look.", 0.85], [50, "Light", "A lighter, subtle tint that stays legal on every side window.", 1.3], [70, "Clear", "Nearly clear. Tinterz recommends 70% or lighter clear ceramic on a windshield.", 1.9]], "services": [{"name": "Window Tint", "img": "svc-tint", "alt": "A white Corvette inside the Tinterz shop", "pr": "From $200", "desc": "LLumar ceramic and carbon films in four lines (Classic, CTX, Pinnacle and Stratos), with a manufacturer’s limited lifetime warranty.", "big": {"label": "Starting At", "num": 200, "pre": "$", "suf": ""}}, {"name": "Paint Protection Film", "img": "svc-ppf", "alt": "A Tinterz installer applying paint protection film to a red car", "pr": "10-Yr Warranty", "desc": "Self-healing film for rock chips and scratches, from Partial Front to Full Body, with 0% APR for 12 months on approved credit.", "big": {"label": "LLumar Warranty", "num": 10, "pre": "", "suf": " Yr"}}, {"name": "Ceramic Coating", "img": "svc-coating", "alt": "A black Corvette with a deep gloss finish at Tinterz", "pr": "Request a Quote", "desc": "Ceramic Pro coatings in 1-, 3- and 5-year packages, applied after a wash and clay bar decon.", "big": {"label": "Pricing", "text": "Custom Quote"}}, {"name": "Vinyl Wraps", "img": "svc-wrap", "alt": "A purple wrapped Tesla inside the Tinterz shop", "pr": "$2,500–$5,000", "desc": "Gloss, satin, matte, metallic, carbon fiber and color-shift films that can be removed without harming the original paint.", "big": {"label": "Typical Range", "text": "$2,500–$5,000"}}], "vehicles": [["Two-Door Coupe", [200, 300, 350, 500]], ["Four-Door Sedan", [220, 330, 440, 640]], ["Small SUV", [280, 350, 400, 580]], ["Full-Size SUV", [300, 400, 450, 640]], ["Pickup Truck", [300, 400, 450, 640]], ["Cybertruck", [300, 400, 450, 640]], ["Tesla Model 3", [480, 580, 680, 880]], ["Tesla Model S", [380, 480, 580, 780]], ["Tesla Model X", [480, 580, 680, 880]], ["Tesla Model Y", [380, 480, 580, 780]]], "quote": {"tint": {"name": "Window Tint", "lab": "FILM", "vehicles": true, "def": 2, "opts": [{"n": "Classic", "s": "Dyed film"}, {"n": "CTX", "s": "Ceramic and dye hybrid"}, {"n": "Pinnacle", "s": "Premium nano-ceramic"}, {"n": "Stratos", "s": "Hybrid-matrix nano-ceramic"}]}, "ppf": {"name": "Paint Protection Film", "lab": "COVERAGE", "vehicles": false, "def": 1, "opts": [{"n": "Partial Front", "s": "Half hood, front bumper and partial fenders"}, {"n": "Full Front", "s": "Full hood, bumper, fenders and mirrors"}, {"n": "Track Pack", "s": "Full front plus rocker panels, A-pillars and roof edge"}, {"n": "Full Body", "s": "Doors, rear bumper and trunk included"}]}, "coating": {"name": "Ceramic Coating", "lab": "PACKAGE", "vehicles": false, "def": 1, "opts": [{"n": "1-Year Package", "s": "Wash, clay bar decon and a Ceramic Pro top coat"}, {"n": "3-Year Package", "s": "Ceramic Pro 9H plus a top coat"}, {"n": "5-Year Package", "s": "Four layers of Ceramic Pro 9H"}]}, "wrap": {"name": "Vinyl Wraps", "lab": "FINISH", "vehicles": false, "def": 0, "opts": [{"n": "Gloss", "s": "Vinyl finish"}, {"n": "Satin", "s": "Vinyl finish"}, {"n": "Matte", "s": "Vinyl finish"}, {"n": "Metallic", "s": "Vinyl finish"}, {"n": "Carbon Fiber", "s": "Vinyl finish"}, {"n": "Color-Shift", "s": "Vinyl finish"}]}}, "work": [["work-lambo-blue", "Blue Lamborghini inside the Tinterz shop"], ["work-countach", "Red Lamborghini, front"], ["work-urus-wrap", "Lamborghini with a printed PPF livery"], ["work-porsche-green", "Green Porsche"], ["work-countach-rear", "Red Lamborghini, rear"], ["work-shop", "Inside the Tinterz shop"]], "locations": [{"id": "tampa", "name": "Tampa", "full": "Tinterz Tampa", "addr": "6818 Benjamin Rd, Tampa, FL 33634", "phone": "(813) 333-5068", "tel": "tel:+18133335068", "chart": true}, {"id": "orlando", "name": "Orlando", "full": "Tinterz Orlando", "addr": "6985 McCoy Rd, Suite 400, Orlando, FL 32822", "phone": "(407) 550-0072", "tel": "tel:+14075500072", "chart": true}, {"id": "clearwater", "name": "Clearwater", "full": "Tinterz Clearwater", "addr": "4499 126th Ave N, Clearwater, FL 33762", "phone": "(727) 476-7744", "tel": "tel:+17274767744", "chart": false}]};
 var q=function(s,r){return (r||document).querySelector(s)},qa=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var fine=matchMedia('(pointer: fine)').matches;
@@ -647,7 +698,31 @@ if(fine&&!reduce){
  qa('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transform='translate('+x*.22+'px,'+y*.32+'px)'});
   b.addEventListener('pointerleave',function(){b.style.transition='transform .5s cubic-bezier(.2,.8,.2,1)';b.style.transform='';setTimeout(function(){b.style.transition=''},500)})});
 }
-window.__tz={heroST:heroST,htl:htl,setP:setP,setPos:setPos,shade:shade};
+
+/* locations: switcher, details, map, cards, pricing label, quote form; remembers the choice */
+var LOCS=DATA.locations,locId='tampa';
+try{var saved=localStorage.getItem('tinterz-location');if(saved&&LOCS.some(function(l){return l.id===saved}))locId=saved}catch(e){}
+function locById(id){for(var i=0;i<LOCS.length;i++)if(LOCS[i].id===id)return LOCS[i];return LOCS[0]}
+function mapQ(a){return encodeURIComponent(a).replace(/%20/g,'+')}
+function applyLoc(id,announce){locId=id;var L=locById(id);
+ try{localStorage.setItem('tinterz-location',id)}catch(e){}
+ qa('[data-loc]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.loc===id?'true':'false')});
+ qa('[data-loc-name]').forEach(function(s){s.textContent=L.full});
+ qa('[data-loc-tel]').forEach(function(a){a.href=L.tel;a.textContent=L.phone});
+ var n=q('#locname');if(n){n.textContent=L.full;q('#locaddr').textContent=L.addr;
+  q('#locdir').href='https://www.google.com/maps/dir/?api=1&destination='+mapQ(L.addr);
+  var f=q('#locmap');f.src='https://www.google.com/maps?q='+mapQ(L.addr)+'&output=embed';f.title='Map of '+L.full;}
+ qa('.loccard').forEach(function(c){c.classList.toggle('sel',c.dataset.card===id)});
+ var fl=q('#floc');if(fl)fl.value=id;
+ var qc=q('#qchart');if(qc)qc.textContent=L.chart?'Tint prices are from the Tinterz tint price chart, which is the same for Tampa and Orlando, and exclude the windshield and sunroof.':'Tint prices are from the Tinterz tint price chart published for Tampa and Orlando, and exclude the windshield and sunroof. Pricing for '+L.name+' varies by location, so please confirm with the shop.';
+ if(announce){var lv=q('#loclive');if(lv)lv.textContent=L.full+' selected. '+L.addr+'. '+L.phone}
+}
+qa('[data-loc]').forEach(function(b){b.addEventListener('click',function(){applyLoc(b.dataset.loc,true)})});
+var floc=q('#floc');if(floc)floc.addEventListener('change',function(){applyLoc(floc.value,true)});
+applyLoc(locId,false);
+qa('.locsw,.locpick').forEach(function(g){g.addEventListener('keydown',function(e){var d=({ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1})[e.key];if(!d)return;var bs=qa('[data-loc]',g),i=bs.indexOf(document.activeElement);if(i<0)return;e.preventDefault();var n=bs[(i+d+bs.length)%bs.length];applyLoc(n.dataset.loc,true);n.focus()})});
+
+window.__tz={loc:function(){return locId},heroST:heroST,htl:htl,setP:setP,setPos:setPos,shade:shade};
 })();
 
 </script>
